@@ -1,0 +1,13 @@
+X_train, X_test, y_train, y_test = train_test_split(clean_tweet, labels, test_size=0.2, random_state=42)
+## Tokenizing -> basically we use tokenisation for many things, its commonly used for feature extraction in preprocessing. btw idk how it works as feature extraction tho :(
+# declare the tokenizer
+tokenizer = Tokenizer()
+# build the vocabulary based on train dataset
+# create hot_labels (idk whty tapi ini penting, kalo ga bakal error)
+y_test = to_categorical(y_test, num_classes=3)
+y_train = to_categorical(y_train, num_classes=3)
+# another look on the number of tweet in test and training data
+
+print(f"num test tweet: {y_test.shape[0]}")
+print(f"num train tweet: {y_train.shape[0]}")
+

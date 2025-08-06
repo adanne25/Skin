@@ -1,0 +1,8 @@
+data = pd.read_csv("/kaggle/input/hate-speech-and-offensive-language-detection/train.csv")
+
+data.head()# dataset shape to know how many tweets in the datasets
+print(f"num of tweets: {data.shape}")
+
+# extract the text and labels
+tweet = list(data['tweet'])
+labels = list(data['class'])
